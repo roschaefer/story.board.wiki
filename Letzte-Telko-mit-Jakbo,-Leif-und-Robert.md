@@ -1,0 +1,1 @@
+Eine intuitive Bedienung des Text-Komponenten ist als erstes wichtig

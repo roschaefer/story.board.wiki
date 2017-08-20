@@ -30,8 +30,8 @@ Sicherstellen, dass lokal auch die master-Branch ausgecheckt ist, damit auch wir
 
 Zur Sicherheit vorher noch mal die Tests ausführen, entweder durch manuelles Neustarten des Builds im Travis-Webinterface oder durch einen Empty Commit:
 
-   git commit --allow-empty
-   git push origin master
+    git commit --allow-empty
+    git push origin master
 
 Anschließend das Deployment mit dem folgenden Capistrano-Befehl starten. Es wird immer die master-Branch von GitHub deployt.
 

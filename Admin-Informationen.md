@@ -10,7 +10,7 @@ Der eigene SSH-Schlüssel kann über die Uberspace-Verwaltungsoberfläche unter 
 Das Uberspace-Wiki (https://wiki.uberspace.de) ist sehr ausführlich. Ansonsten hilft der Support teilweise auch sehr schnell (hallo@uberspace.de). Am besten einfach Fragestellungen auf deutsch Google (»Uberspace Meine Frage« oder »site:wiki.uberspace.de Meine Frage«).
 
 ### Twitter
-Sollte es einmal Probleme mit dem Server geben, kommuniziert Uberspace das meistens sehr schnell auf Twitter (@uberspace). Auf den Server »perseus« achten.
+Sollte es einmal Probleme mit dem Server geben, kommuniziert Uberspace das meistens sehr schnell auf Twitter ([@uberspace](https://twitter.com/uberspace)). Auf den Server »perseus« achten.
 
 ## Deployment
 Für das Deployment des story.boards wird Capistrano (https://capistranorb.com) verwendet.

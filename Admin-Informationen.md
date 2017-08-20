@@ -29,6 +29,7 @@ Sicherstellen, dass lokal auch die master-Branch ausgecheckt ist, damit auch wir
     git status
 
 Zur Sicherheit vorher noch mal die Tests ausführen, entweder durch manuelles Neustarten des Builds im Travis-Webinterface oder durch einen Empty Commit:
+
    git commit --allow-empty
    git push origin master
 
